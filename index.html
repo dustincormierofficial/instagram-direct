@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instagram Redirect</title>
+  <script>
+    window.onload = function() {
+      // Try opening the Instagram app directly
+      window.location = "instagram://user?username=howtorockastrology";
+      
+      // Fallback after 1 second to browser version
+      setTimeout(function() {
+        window.location = "https://www.instagram.com/howtorockastrology";
+      }, 1000);
+    };
+  </script>
+</head>
+<body>
+  <p>Redirecting to Instagram...</p>
+</body>
+</html>
